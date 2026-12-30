@@ -1,0 +1,1 @@
+{"schema":"remini.imu.window.v1","source":"mock-mpu6050","timestamp_s":12.0,"units":{"acceleration":"g","gyroscope":"deg/s"},"samples":[{"ax":0.01,"ay":0.03,"az":0.99,"gx":0.2,"gy":0.1,"gz":0.3},{"ax":0.18,"ay":0.02,"az":1.01,"gx":4.0,"gy":0.4,"gz":0.7},{"ax":-0.08,"ay":0.04,"az":0.97,"gx":2.1,"gy":0.2,"gz":0.1}]}

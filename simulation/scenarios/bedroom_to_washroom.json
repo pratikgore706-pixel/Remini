@@ -1,0 +1,14 @@
+{
+  "scenario": "bedroom_to_washroom",
+  "description": "Synthetic observations illustrating an ambiguous boundary followed by a dominant washroom beacon and confirmed doorway approach.",
+  "time_unit": "seconds (simulated monotonic)",
+  "events": [
+    {"t": 0, "type": "ble", "beacon_id": "bedroom", "rssi_dbm": -52},
+    {"t": 2, "type": "ble", "beacon_id": "hallway", "rssi_dbm": -55},
+    {"t": 4, "type": "ble", "beacon_id": "washroom", "rssi_dbm": -53},
+    {"t": 6, "type": "distance", "distance_mm": 430, "valid": true},
+    {"t": 7, "type": "distance", "distance_mm": 410, "valid": true},
+    {"t": 8, "type": "distance", "distance_mm": 390, "valid": true}
+  ],
+  "expected_behavior": ["room may remain unknown while RSSI is ambiguous", "washroom light turns on only after configured stable approach confirmation"]
+}
